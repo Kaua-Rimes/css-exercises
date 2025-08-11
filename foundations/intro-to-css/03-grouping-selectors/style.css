@@ -1,0 +1,14 @@
+.both{
+    font-size: 28px;
+    font: 'Helvetica', 'Times New Roman';
+    fallback: 'sans-serif';
+}
+
+.button1 {
+    background-color: black;
+    color: white;
+}
+
+.button2 {
+    background-color: yellow;
+}
